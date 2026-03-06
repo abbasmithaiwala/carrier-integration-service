@@ -1,0 +1,56 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      },
+      "TransactionReference": {
+        "CustomerContext": "rating"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": { "Code": "03" },
+        "TotalCharges": { "CurrencyCode": "USD", "MonetaryValue": "12.34" },
+        "BillingWeight": {
+          "UnitOfMeasurement": { "Code": "LBS" },
+          "Weight": "5.0"
+        }
+      },
+      {
+        "Service": { "Code": "02" },
+        "TotalCharges": { "CurrencyCode": "USD", "MonetaryValue": "28.50" },
+        "BillingWeight": {
+          "UnitOfMeasurement": { "Code": "LBS" },
+          "Weight": "5.0"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "2"
+        }
+      },
+      {
+        "Service": { "Code": "01" },
+        "TotalCharges": { "CurrencyCode": "USD", "MonetaryValue": "45.99" },
+        "BillingWeight": {
+          "UnitOfMeasurement": { "Code": "LBS" },
+          "Weight": "5.0"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "1"
+        }
+      },
+      {
+        "Service": { "Code": "13" },
+        "TotalCharges": { "CurrencyCode": "USD", "MonetaryValue": "38.75" },
+        "BillingWeight": {
+          "UnitOfMeasurement": { "Code": "LBS" },
+          "Weight": "5.0"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "1"
+        }
+      }
+    ]
+  }
+}

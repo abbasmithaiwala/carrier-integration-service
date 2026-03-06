@@ -1,0 +1,10 @@
+{
+  "response": {
+    "errors": [
+      {
+        "code": "9999",
+        "message": "An internal error has occurred. Please try again later."
+      }
+    ]
+  }
+}
